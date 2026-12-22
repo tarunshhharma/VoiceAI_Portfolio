@@ -1,0 +1,152 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name="description" content="Tarun Sharma, AI engineer in Noida. Try a Hinglish voice agent and LoanLens, and explore local inference benchmarks."><title>Tarun Sharma — AI Engineer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#222224;color:ivory;font:18px Arial;letter-spacing:-.04em}a{color:inherit;text-underline-offset:5px}a:hover{opacity:.65}header,main,footer{padding:3vw}header{height:100svh;min-height:600px;display:flex;flex-direction:column;position:relative;overflow:hidden}nav,aside,footer{display:flex;justify-content:space-between;gap:20px}nav p{margin:0;width:57%;font-size:clamp(22px,2.3vw,48px);line-height:1.04;letter-spacing:-.05em}nav div,aside,footer{font:13px/1.4 monospace;letter-spacing:0;text-transform:uppercase}nav a,aside a{text-decoration:none}h1{margin:auto 0;height:48vh}svg{width:100%;height:100%;fill:currentColor}canvas{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:min(62vw,78vh);pointer-events:none}aside{border-bottom:1px solid;padding-bottom:12px;align-items:end}aside a:last-child{font:bold 18px Arial;letter-spacing:-.05em}section{padding:6vw 0}h2{font-size:max(44px,6vw);font-weight:400;letter-spacing:-.075em;margin:0 0 4vw}details,footer{border-top:1px solid}summary{padding:26px 0;display:flex;gap:3vw;font-size:clamp(23px,3vw,60px);letter-spacing:-.055em;cursor:pointer}summary:after{content:'+';margin-left:auto}details[open] summary:after{content:'−'}main p{max-width:660px;margin:0 0 32px 5vw;font-size:20px;line-height:1.42;letter-spacing:-.025em}footer{align-items:center}footer a:first-child{font:4vw Arial;text-transform:none;letter-spacing:-.06em}
+#top{height:195svh}header{position:sticky;top:0;min-height:0}h1{opacity:var(--fade,1)}canvas{max-width:100%}.caption{position:absolute;bottom:17%;width:94%;text-align:center;opacity:var(--show,0);font-size:clamp(18px,2vw,40px);pointer-events:none}
+main{padding-top:0}section{padding:7vw 0}details{border-color:#777}summary{list-style:none;align-items:baseline}summary::-webkit-details-marker{display:none}summary:hover,summary:focus-visible{color:#bbcfff}
+small,.label,dt,.stack{font:13px/1.5 monospace;text-transform:uppercase;letter-spacing:0;color:#c2c8d5}
+.case,.bio{display:grid;grid-template-columns:40% 1fr;gap:6vw;padding:2vw 0 5vw}main p{margin:0 0 1.2em;max-width:53ch}figure{margin:0}strong{font:normal clamp(57px,8vw,155px)/1 Arial;letter-spacing:-.085em;display:block;margin-bottom:10px}figure svg{display:block;width:95%;height:auto;margin-top:2vw}figcaption{font-size:18px;color:#ccc} .stack{margin:2em 0}#about{border-top:1px solid}h3{font-weight:400;font-size:clamp(26px,2.7vw,60px);margin:0 0 .6em;letter-spacing:-.05em}dt{margin:1.5em 0 .4em}dd{margin:0;font-size:20px;line-height:1.4}footer{padding-block:6vw}footer a:first-child{font-size:5.4vw}a:focus-visible,summary:focus-visible{outline:2px solid #bdd5ff;outline-offset:5px}
+@media(max-width:740px){
+ header,main,footer{padding:5vw}header{min-height:0}nav{flex-direction:column-reverse;gap:4vh}nav p{width:100%;font-size:clamp(18px,5.2vw,26px)}nav div{display:flex;justify-content:space-between;width:100%}canvas{top:55%}h1{height:35vw}aside,footer{flex-wrap:wrap;gap:12px}aside span:nth-child(2){display:none}aside a:last-child{font-size:14px}aside,nav div{font-size:11px}.caption{width:90%;bottom:19%}.case,.bio{grid-template-columns:1fr;gap:25px;padding:16px 0 50px}main p,dd{font-size:18px}section{padding:55px 0}footer a:first-child{width:100%;font-size:8vw}summary{font-size:6vw}figure svg{max-width:330px}}
+@media(max-height:540px){nav p{font-size:16px}header{padding:2vw}nav{gap:10px}h1{height:37vh}aside,nav div{font-size:10px}.caption{bottom:18%;font-size:15px}}
+@media(prefers-reduced-motion:reduce){#top{height:auto}header{position:relative}}
+</style><style>
+:root{--ice:#c1d6ff;scroll-padding-top:18px}body{background:#212123;color:#faf9f2}
+::selection{background:var(--ice);color:#18181a}
+#work{padding-bottom:0}#work h2{display:flex;align-items:center;justify-content:space-between}
+#work h2 small{color:var(--ice)}
+article{border-top:1px solid #68686c;padding:3vw 0 6vw}
+article h3{display:flex;align-items:baseline;gap:2vw;font-size:clamp(35px,5.6vw,110px);letter-spacing:-.07em}
+article h3 small{color:var(--ice)}
+.case{padding:0;align-items:center;grid-template-columns:43% 1fr}
+figure{position:relative}figure strong{font-size:clamp(52px,6.4vw,130px)}
+figure svg{margin:18px 0 0}figure .art{margin:0 0 24px;width:100%;background:#19191b}
+.art g{transform-origin:center;transition:transform .75s}
+.art:hover g{transform:scale(1.06)}
+.stack{max-width:54ch;line-height:1.7}
+.links{display:flex;flex-wrap:wrap;gap:24px;align-items:center}
+.action{display:inline-block;background:var(--ice);color:#171719;padding:15px 22px;text-decoration:none;font-weight:bold;transition:transform .25s}
+.action:hover{transform:translateY(-3px);opacity:1;background:#faf9f2}
+.next{display:block;text-align:right;margin-top:3vw;text-decoration:none;font:13px monospace;text-transform:uppercase;letter-spacing:0;color:var(--ice)}
+#about{background:#eae9e2;color:#212123;margin:0 -3vw;padding:6vw 3vw}
+#about :is(.label,dt){color:#464650}
+.bio{padding:3vw 0;border-top:1px solid #aaa}
+footer{flex-wrap:wrap}footer h2{width:100%;font:normal 11vw/.94 Arial;letter-spacing:-.09em;text-transform:none;margin-bottom:2vw}
+footer a:first-of-type{font:normal 4.3vw Arial;text-transform:none;letter-spacing:-.05em;color:var(--ice)}
+#progress{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--ice);transform:scaleX(0);transform-origin:left;z-index:2;pointer-events:none}
+@media(min-width:900px){article:nth-of-type(2) .case{grid-template-columns:1fr 43%}article:nth-of-type(2) figure{order:2}}
+@media(max-width:740px){.case{grid-template-columns:1fr}article{padding:32px 0 54px}article h3{margin-bottom:26px}figure .art{max-width:none}figure svg:not(.art){max-width:100%}#work h2 small{display:none}#about{margin:0 -5vw;padding:50px 5vw}.bio{padding:26px 0}footer{padding-block:48px}footer a:first-of-type{font-size:8vw;width:100%;margin-bottom:20px}.links{gap:16px;font-size:17px}.next{margin-top:36px}}
+@media(prefers-reduced-motion:no-preference){
+.play .art g{animation:enter .9s ease-out}
+.play figure svg:not(.art) path{animation:grow 1s ease-out}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes enter{from{opacity:.2;transform:translateY(18px) scale(.93)}}
+}
+</style><body><div id="progress"></div><div id="top"><header><nav><p>I’m Tarun Sharma, an AI engineer based in Noida. I build voice agents that switch between Hindi and English, then test how they handle interruptions, delays and difficult calls.</p><div><a href="#work">Projects (03)</a>　<a href="#about">About</a>　<a href="#contact">Contact ↘</a></div></nav>
+<h1 aria-label="Tarun Sharma"><svg viewBox="0 0 1000 300" preserveAspectRatio="none"><text x="0" y="273" textLength="986" lengthAdjust="spacingAndGlyphs" font-family="Arial" font-weight="1000" font-size="340" stroke="currentColor" stroke-width="9" letter-spacing="-13">TARUN</text></svg></h1><canvas width="440" height="440" aria-hidden="true"></canvas>
+<aside><span>Tarun Sharma<br>AI Engineer</span><span>Voice AI / Retrieval / Inference<br>Noida, India</span><a href="https://github.com/tarunshhharma">GitHub ↗</a><a href="#work">Explore projects ↓</a></aside><div class="caption">Hinglish voice agent · 2.5 s to first audio on tool calls</div></header></div>
+<main><section id="work"><h2>Selected work <small>01 — 03 / Projects</small></h2>
+<article id="voice"><h3><small>01</small>Hinglish voice agent</h3>
+<div class="case"><figure><svg class="art" viewBox="0 0 480 212" aria-hidden="true"><defs><linearGradient id="silver0" x2=".3" y2="1"><stop stop-color="#535b6b"/><stop offset=".24" stop-color="#c1d6ff"/><stop offset=".44" stop-color="#fff"/><stop offset=".55" stop-color="#69798e"/><stop offset=".81" stop-color="#eef2ff"/><stop offset="1" stop-color="#6d7791"/></linearGradient></defs><g fill="none" stroke="url(#silver0)"></g></svg><strong>2.5 s</strong><figcaption>Time to first audio on tool calls</figcaption>
+<svg viewBox="0 0 380 88" aria-label="4.9 s, 2.5 s" role="img"><g font-family="monospace" font-size="13"><text y="15">4.9 s</text><text y="60">2.5 s</text></g><path stroke="#888990" stroke-width="7" d="M0 28H380"/><path stroke="#c1d6ff" stroke-width="7" d="M0 73H193.8"/></svg></figure>
+<div><p>A caller can switch languages, interrupt mid-sentence or ask for a payment link. I built a voice agent for EMI collections that handles all three and verifies identity before sharing loan details.</p><p>I timed each stage of the streaming pipeline and cut the wait for the first audio from 4.9 to 2.5 seconds on turns that used a tool. Across 36 test calls with nine caller personas, task success rose from 89% to 97% with zero compliance violations.</p><div class="stack">Python · FastAPI · WebSockets · Sarvam · Silero VAD · OpenAI · SQLite</div><div class="links"><a class="action" href="https://emi-voice-agent.onrender.com/?code=Lakers-e15794">Try voice agent ↗</a><a  href="https://github.com/tarunshhharma/emi-voice-agent">View source ↗</a></div></div></div><a class="next" href="#loanlens">Next / LoanLens ↓</a></article>
+<article id="loanlens"><h3><small>02</small>LoanLens</h3>
+<div class="case"><figure><svg class="art" viewBox="0 0 480 212" aria-hidden="true"><defs><linearGradient id="silver1" x2=".3" y2="1"><stop stop-color="#535b6b"/><stop offset=".24" stop-color="#c1d6ff"/><stop offset=".44" stop-color="#fff"/><stop offset=".55" stop-color="#69798e"/><stop offset=".81" stop-color="#eef2ff"/><stop offset="1" stop-color="#6d7791"/></linearGradient></defs><g fill="none" stroke="url(#silver1)"></g></svg><strong>91%</strong><figcaption>Citation accuracy on a 40-question test set</figcaption>
+<svg viewBox="0 0 380 88" aria-label="Retrieval 94%, Citations 91%" role="img"><g font-family="monospace" font-size="13"><text y="15">Retrieval 94%</text><text y="60">Citations 91%</text></g><path stroke="#888990" stroke-width="7" d="M0 28H357"/><path stroke="#c1d6ff" stroke-width="7" d="M0 73H345.8"/></svg></figure>
+<div><p>A borrower needs to know where a loan agreement spells out a fee. LoanLens answers with a clause and page number, extracts ten key terms and flags risky language.</p><p>I split three Indian bank agreements by clause and combined keyword and embedding search. On 40 hand-labelled questions, retrieval reached a 94% hit rate. The service also masks personal identifiers and blocked all 15 prompt-injection attempts in testing.</p><div class="stack">FastAPI · Chroma · BM25 · Pydantic · Streamlit · Docker · GitHub Actions</div><div class="links"><a class="action" href="https://loanlens-w4kp.onrender.com/?code=Lakers">Try LoanLens ↗</a><a  href="https://github.com/tarunshhharma/LoanLens">View source ↗</a></div></div></div><a class="next" href="#inference">Next / Local LLM serving ↓</a></article>
+<article id="inference"><h3><small>03</small>Local LLM serving</h3>
+<div class="case"><figure><svg class="art" viewBox="0 0 480 212" aria-hidden="true"><defs><linearGradient id="silver2" x2=".3" y2="1"><stop stop-color="#535b6b"/><stop offset=".24" stop-color="#c1d6ff"/><stop offset=".44" stop-color="#fff"/><stop offset=".55" stop-color="#69798e"/><stop offset=".81" stop-color="#eef2ff"/><stop offset="1" stop-color="#6d7791"/></linearGradient></defs><g fill="none" stroke="url(#silver2)"></g></svg><strong>42.5 ms</strong><figcaption>Median time to first token with prefix caching</figcaption>
+<svg viewBox="0 0 380 88" aria-label="254 ms, 42.5 ms" role="img"><g font-family="monospace" font-size="13"><text y="15">254 ms</text><text y="60">42.5 ms</text></g><path stroke="#888990" stroke-width="7" d="M0 28H380"/><path stroke="#c1d6ff" stroke-width="7" d="M0 73H63.46"/></svg></figure>
+<div><p>How quickly can a voice agent answer on a laptop GPU with 6 GB of memory? I cut median time to first token from 254 ms to 42.5 ms with prefix caching. Batching four callers increased throughput 2.5×.</p><p>Speed came with an accuracy trade-off. The local model answered 12 of 20 cases correctly, compared with 19 for the API. I used that gap to plan a hybrid system that sends complex or compliance-sensitive turns to the API.</p><div class="stack">Qwen2.5-3B · llama.cpp · vLLM · CUDA · GGUF · AWQ</div><div class="links"><a class="action" href="https://github.com/tarunshhharma/Local-Voice-AI-Agent">View source ↗</a></div></div></div><a class="next" href="#about">Next / About me ↓</a></article></section>
+<section id="about"><h2>About me</h2>
+<div class="bio"><div class="label">Experience / April 2021 – April 2026<br>Noida, India</div><div><h3>Systems Engineer, Tata Consultancy Services</h3><p>I worked on voice conversations for a government income tax project using TCS Conversa. When calls failed, I traced the conversation and application logs, then worked with developers to fix the underlying issue.</p><p>I also worked with EverestIMS to validate monitoring tools against existing systems, checking process coverage and server resource usage.</p></div></div>
+<div class="bio"><div class="label">Technical skills</div><div><h3>Voice, retrieval and evaluation</h3><dl><dt>Speech and agents</dt><dd>Sarvam, Deepgram, ElevenLabs, Silero VAD, turn-taking and tool calling</dd><dt>Language models and search</dt><dd>LangGraph, Hugging Face Transformers, Chroma, BM25 and reciprocal rank fusion</dd><dt>Evaluation and safety</dt><dd>LLM judges, latency profiling, red teaming and personal data masking</dd><dt>Backend and deployment</dt><dd>Python, SQL, FastAPI, asyncio, Docker, pytest, GitHub Actions, llama.cpp and vLLM</dd></dl></div></div>
+<div class="bio"><div class="label">Education / 2020</div><div><h3>B.Tech, Computer Science and Engineering</h3><p>IIMT College of Engineering · CGPA 8.0/10</p></div></div></section></main>
+<footer id="contact"><h2>Let’s talk.</h2><a href="mailto:taruns802@gmail.com">taruns802@gmail.com ↗</a><a href="https://github.com/tarunshhharma">GitHub ↗</a><a href="https://linkedin.com/in/taruns802">LinkedIn ↗</a><a href="#top">Back to top ↑</a></footer>
+<script>
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),
+stage=document.querySelector('header'),track=document.querySelector('#top'),
+reduce=matchMedia('(prefers-reduced-motion: reduce)');
+const {sin,cos,PI,sqrt,exp,min,max,abs}=Math;
+let tx=0,ty=0,rx=0,ry=0,frame=0,timer,p=0,depth,img;
+function draw(n){
+ if(canvas.width!==n||!img){
+  canvas.width=canvas.height=n;img=ctx.createImageData(n,n);depth=new Float32Array(n*n)
+ }
+ const data=img.data;
+ data.fill(0);depth.fill(-10000);
+ const a=rx*.48,b=ry*.44,q=1-p,steps=Math.ceil(n*(1.6+20*p**6));
+ // Sweep a variable-radius tube through 3D space and retain its front surface.
+ for(let i=0;i<=steps;i++){
+  let f=i/steps,t=f*2*PI,X=-.036+.136*(cos(t)+2*cos(2*t)),Y=.133*(sin(t)-2*sin(2*t)),Z=.17*sin(3*t);
+  let x=X*cos(a)+Z*sin(a),z=Z*cos(a)-X*sin(a),y=Y*cos(b)-z*sin(b);
+  z=z*cos(b)+Y*sin(b);
+  let amp=(.13+.064*cos(5*t)+.038*sin(3*t))*sin(t/2)**1.3;
+  let cx=n*(.5+q*x+p*.94*(f-.5)),cy=n*(.5+q*y+p*amp*sin(14*t+rx*3+ry)),cz=n*q*z,
+  r=n*(q*(.064+.032*sin(5*t+.7)+.013*cos(9*t))+p*(.005+.006*sin(t/2)));
+  for(let j=max(0,Math.ceil(cy-r));j<=min(n-1,cy+r);j++){
+   let h=r*r-(j-cy)**2,w=sqrt(h),end=min(n-1,cx+w);
+   for(let l=max(0,Math.ceil(cx-w)),k=j*n+l;l<=end;l++,k++){
+    let d=cz+sqrt(h-(l-cx)**2);
+    if(d>depth[k])depth[k]=d
+   }
+  }
+ }
+ for(let k=n;k<n*n-n;k++){
+  if(depth[k]===-10000)continue;
+  let u=(depth[k-1]-depth[k+1])/2,v=(depth[k-n]-depth[k+n])/2,d=2/(1+u*u+v*v),x=u*d,y=v*d,w=d-1;
+  let s=y+.23*sin(5*x+2*w)+.16*x+.12*ry,L=20+32*(1-w)+126*exp(-10*(s+.52)**2)+170*exp(-750*(s+.23)**2)+120*exp(-85*(s-.68)**2)+186*exp(-240*(x+.52-.3*y)**2)*abs(y)+85*(1-d/2)**5;
+  let m=k*4;data[m]=L+46*exp(-100*(s-.36)**2);data[m+1]=L*1.04;data[m+2]=L*1.1+39*exp(-25*(s+.32)**2);data[m+3]=255
+ }
+ ctx.putImageData(img,0,0)
+}
+function schedule(){if(!frame)frame=requestAnimationFrame(update)}
+function update(){
+ frame=0;
+ let pos=track.getBoundingClientRect(),height=stage.offsetHeight;
+ document.querySelector('#progress').style.transform='scaleX('+scrollY/max(1,document.documentElement.scrollHeight-innerHeight)+')';
+ if(pos.bottom<0)return;
+ let t=min(1,max(0,-pos.top/max(1,pos.height-height)));
+ p=reduce.matches?0:t*t*(3-2*t);
+ rx+=(tx-rx)*.24;ry+=(ty-ry)*.24;
+ if(reduce.matches)rx=ry=0;
+ stage.style.setProperty('--fade',max(0,1-p*2));
+ stage.style.setProperty('--show',max(0,2*p-1));
+ const width=stage.clientWidth;
+ let size=min(width*(width<=740?.94:.62),height*.78);
+ canvas.style.width=(size+(min(width*.99,height*1.16)-size)*p)+'px';
+ clearTimeout(timer);
+ draw(440);
+ if(!reduce.matches&&abs(tx-rx)+abs(ty-ry)>.008)schedule();
+ else timer=setTimeout(()=>draw(1000),145)
+}
+stage.onpointermove=e=>{
+ if(reduce.matches)return;
+ let rect=stage.getBoundingClientRect();
+ tx=2*e.clientX/rect.width-1;ty=2*(e.clientY-rect.top)/rect.height-1;schedule()
+};
+stage.onpointerleave=()=>{tx=ty=0;schedule()};
+addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);reduce.onchange=schedule;
+update();
+
+document.querySelectorAll('.art g').forEach((group,index)=>{
+ let paths='';
+ for(let i=0;i<64;i++){
+  let t=i/63,x=38+404*t,y=106;
+  if(index===0){
+   let r=6+sin(t*PI)**1.3*(52+30*cos(t*PI*6)),offset=18*sin(t*PI*4);
+   paths+='<ellipse cx="'+x+'" cy="'+(y+offset)+'" rx="'+(.52*r)+'" ry="'+r+'" transform="rotate('+(28*sin(t*PI*2))+' '+x+' '+(y+offset)+')"/>';
+  }else if(index===1){
+   let a=144+t*186,b=130-50*t;
+   paths+='<path d="M'+a+' '+b+' l-70 -42 73 -49 70 42Z" transform="translate(0 25) rotate('+(t*45-22)+' '+a+' '+b+')"/>';
+  }else{
+   let r=16+64*Math.pow(abs(cos(PI*2*t)),2),s=14*sin(t*PI*4);
+   paths+='<ellipse cx="'+x+'" cy="'+(106+s)+'" rx="'+(r*.48)+'" ry="'+r+'" transform="rotate('+(t*180)+' '+x+' '+(106+s)+')"/>';
+  }
+ }
+ group.innerHTML=paths;
+});
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{
+ if(e.isIntersecting){e.target.classList.add('play');observer.unobserve(e.target)}
+}),{threshold:.12});
+document.querySelectorAll('article').forEach(el=>observer.observe(el));
+</script></body></html>
